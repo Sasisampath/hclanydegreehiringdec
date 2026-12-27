@@ -17,5 +17,5 @@ export function Header() {
 }
 
 export function Creator() {
-  return <section className="creator" aria-labelledby="creator-title"><img src="/assets/sasi.webp" alt="Product with Sasi" width={72} height={72}/><h2 id="creator-title">Curated by Product with Sasi 💙</h2><p>Helping you discover career opportunities beyond the usual companies.</p><ExternalLink className="primary btn-motion" href={hiring.instagram}>Follow for more verified job opportunities</ExternalLink><ExternalLink className="hr" href={hiring.linkedin}>Connect on LinkedIn</ExternalLink></section>;
+  return <section className="creator" aria-labelledby="creator-title"><img src="/assets/sasi.webp" alt="Product with Sasi" width={72} height={72}/><h2 id="creator-title">Curated by Product with Sasi 💙</h2><p>Helping you discover career opportunities beyond the usual companies.</p><ExternalLink className="primary btn-motion" href={hiring.linkedin}>Connect on LinkedIn</ExternalLink><ExternalLink className="hr" href={hiring.instagram}>Follow on Instagram</ExternalLink></section>;
 }

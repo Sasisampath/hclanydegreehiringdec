@@ -11,73 +11,9 @@
 /* Restore Growfin heading weights and centered avatar after Tailwind preflight. */
 h2{font-weight:700}.salary-card h2{font-weight:750}.creator img{display:block;margin:0 auto 10px}.creator .primary{max-width:100%}
 
+/* Preserve the original layout with the creator card next to the hero. */
+.hero .creator{margin:0;background:#f5f9ff;border-color:#deebfb;padding:24px 20px}.hero .creator img{width:60px;height:60px}.hero .creator .primary{width:100%}.hero .creator p{margin:8px 0 13px}.hero .creator .hr{margin-top:1px}.eligibility-layout{grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.header .social .social-text{display:inline;font-size:12px}.header .social{gap:5px}.hero .creator{padding:16px 18px}.hero .creator img{width:48px;height:48px;margin-bottom:7px}.hero .creator h2{font-size:18px}.hero .creator p{font-size:13px;margin:5px 0 10px}.hero .creator .hr{min-height:44px;margin:0}.hero .creator .primary{min-height:46px}.hero .creator .hr{font-size:12px}.hero .creator .primary{border-radius:24px}}
+@media(max-width:360px){.header .social .social-text{font-size:11px}.header .brand{font-size:14px}}
 
-/* Reel-first condensed layout: the video carries the full explanation. */
-:root{--head:60px}
-.compact-page{width:min(850px,calc(100% - 40px));padding:28px 0 24px}
-.compact-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,0.85fr);gap:24px;align-items:center}
-.compact-company{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-bottom:12px}
-.compact-company .wordmark{width:125px;height:30px;margin:0;object-fit:cover;object-position:center}
-.compact-status{display:flex;align-items:center;flex-wrap:wrap;gap:4px;color:#17643f;font-weight:600;font-size:11px;line-height:1.25}
-.status-dot{width:7px;height:7px;border-radius:50%;background:#19824b;flex:none}
-.compact-date{font-weight:400;color:var(--muted)}
-.compact-intro h1{font-size:clamp(34px,4vw,46px);line-height:1.1;letter-spacing:-.05em;font-weight:780;margin:0}
-.compact-intro h1 span{color:var(--blue)}
-.compact-role{color:var(--ink);font-size:17px;line-height:1.3;font-weight:650;margin:8px 0 0}
-.compact-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;background:var(--pale);border:1px solid #d7e6f8;border-radius:13px;padding:9px}
-.compact-fact{min-width:0;background:#fff;border:1px solid #dce8f6;border-radius:8px;padding:9px 11px;display:flex;flex-direction:column;gap:3px}
-.compact-fact strong{color:var(--blue);font-size:16px;line-height:1.2;font-weight:740;letter-spacing:-.025em}
-.compact-fact span{color:var(--muted);font-size:11px;line-height:1.25}
-.compact-details{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-.compact-salary,.compact-rounds{display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:10px;padding:12px 15px;min-width:0}
-.compact-salary{background:var(--blue);color:white}
-.compact-salary>div,.compact-rounds>div{min-width:0;display:flex;flex-direction:column;gap:3px}
-.compact-salary span,.compact-rounds span{font-size:11px;line-height:1.3}
-.compact-salary span{color:#e8f3ff}
-.compact-salary strong{font-size:27px;line-height:1.1;font-weight:760;letter-spacing:-.04em;white-space:nowrap}
-.compact-salary p{color:#f1f7ff;font-size:11px;max-width:132px;line-height:1.35;text-align:right;margin:0}
-.compact-rounds{background:#fff;border:1px solid var(--line)}
-.compact-rounds span{color:var(--muted)}
-.compact-rounds strong{color:var(--ink);font-size:16px;line-height:1.3;font-weight:700}
-.compact-rounds .rounds-note{flex-shrink:0;text-align:right}
-.compact-apply-desktop{margin-top:14px}
-.compact-apply-desktop .apply{min-height:48px;border-radius:9px;max-width:100%}
-.compact-notes{font-size:12px;line-height:1.5;color:var(--muted);margin:12px 0 4px}
-.compact-links{display:flex;flex-wrap:wrap;align-items:center;gap:2px 17px}
-.compact-links a{font-size:12px;font-weight:650;color:var(--blue);padding:8px 0;min-height:38px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:2px}
-.compact-footer{border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.45;padding-top:10px;margin-top:1px}
-@media(max-width:760px){
-  :root{--head:58px}
-  .compact-page{width:calc(100% - 28px);padding:13px 0 calc(97px + env(safe-area-inset-bottom,0px))}
-  .compact-top{grid-template-columns:1fr;gap:12px}
-  .compact-company{margin-bottom:7px;justify-content:space-between}
-  .compact-company .wordmark{width:105px;height:26px}
-  .compact-intro h1{font-size:clamp(29px,7.7vw,34px);letter-spacing:-.045em}
-  .compact-role{font-size:15px;margin:5px 0 0}
-  .compact-facts{padding:7px;gap:6px}
-  .compact-fact{padding:9px 10px;gap:2px}
-  .compact-fact strong{font-size:16px}
-  .compact-details{grid-template-columns:1fr;gap:7px;margin-top:10px}
-  .compact-salary,.compact-rounds{padding:10px 12px}
-  .compact-salary strong{font-size:26px}
-  .compact-salary p{max-width:115px}
-  .compact-rounds strong{font-size:15px}
-  .compact-apply-desktop{display:none}
-  .compact-notes{font-size:12px;margin:9px 0 2px}
-  .compact-links{gap:0 12px;justify-content:space-between}
-  .compact-links a{font-size:11px;padding:6px 0}
-  .compact-footer{padding-top:7px;margin-top:1px;font-size:11px}
-  .compact-mobile-apply{padding:8px 14px calc(9px + env(safe-area-inset-bottom,0px))}
-  .compact-mobile-apply .apply{min-height:46px;border-radius:8px}
-  .compact-mobile-apply p{font-size:10px;margin-top:3px}
-}
-@media(max-width:360px){
- .compact-page{width:calc(100% - 24px)}
- .compact-intro h1{font-size:29px}
- .compact-company{gap:5px}
- .compact-status{font-size:10px;gap:3px}
- .compact-fact strong{font-size:15px}
- .compact-links{gap:0 9px;justify-content:flex-start}
- .compact-links a{font-size:11px}
-}
-
+@media(max-width:760px){.hero .creator{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:12px;align-items:center;text-align:left}.hero .creator img{grid-row:span 2;margin:0}.hero .creator p{margin:4px 0 0}.hero .creator .primary,.hero .creator .hr{grid-column:1/-1}.hero .creator .primary{margin-top:12px}.hero .creator .hr{justify-content:center}}
