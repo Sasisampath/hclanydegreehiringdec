@@ -42,12 +42,6 @@ export default function Home() {
       <section className="section" id="apply" aria-labelledby="apply-title"><h2 id="apply-title">How to apply</h2>
         <div className="apply-grid">
           <div className="apply-card"><p className="eyebrow">CANDIDATE REGISTRATION</p><h3 className="text-xl font-bold tracking-tight">Graduate Trainee – Global Service Desk</h3><p className="muted mt-2">Read the instructions, select your location preference, enter accurate academic details and review the terms before submitting.</p><ApplicationButton className="apply btn-motion">Open Registration Form</ApplicationButton><p className="form-note">The HCLTech-branded Microsoft form was accessible on {hiring.verificationDate}; the exact link matches a <ExternalLink className="soft-link" href="https://lnkd.in/gJfCBWTG">publicly shared HCLTech recruitment notice</ExternalLink>. It is hosted on Microsoft Forms, not HCLTech’s own domain. Confirm authenticity with HCLTech before submitting personal information.</p></div>
-          <div className="apply-card"><h3 className="text-lg font-bold tracking-tight mb-3">Official career resources</h3><ul className="link-list">
-            <li><ExternalLink href={hiring.campusUrl}>HCLTech campus hiring <span aria-hidden="true">→</span></ExternalLink></li>
-            <li><ExternalLink href={hiring.careersUrl}>HCLTech careers page <span aria-hidden="true">→</span></ExternalLink></li>
-            <li><ExternalLink href={hiring.recruiterUrl}>Search HCLTech recruiters on LinkedIn <span aria-hidden="true">→</span></ExternalLink></li>
-            <li><ExternalLink href={hiring.privacyUrl}>HCLTech privacy statement <span aria-hidden="true">→</span></ExternalLink></li>
-          </ul></div>
         </div>
       </section>
       <section className="section important" aria-labelledby="important-title"><h2 id="important-title">Important before applying</h2><ul>

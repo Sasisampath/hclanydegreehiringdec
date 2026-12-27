@@ -17,3 +17,6 @@ h2{font-weight:700}.salary-card h2{font-weight:750}.creator img{display:block;ma
 @media(max-width:360px){.header .social .social-text{font-size:11px}.header .brand{font-size:14px}}
 
 @media(max-width:760px){.hero .creator{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:12px;align-items:center;text-align:left}.hero .creator img{grid-row:span 2;margin:0}.hero .creator p{margin:4px 0 0}.hero .creator .primary,.hero .creator .hr{grid-column:1/-1}.hero .creator .primary{margin-top:12px}.hero .creator .hr{justify-content:center}}
+
+/* Keep the remaining registration card full-width. */
+.apply-grid{grid-template-columns:minmax(0,1fr)}
